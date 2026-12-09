@@ -32,6 +32,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <label>Password</label>
     <input type="password" name="password" required>
     <button type="submit">Login</button>
+    <label>Username:admin / Password:admin123</label>
   </form>
 <script src="assets/pwa.js"></script>
 </body>
